@@ -8,3 +8,4 @@ if __name__ == "__main__":
     output = get_greeting("Angelina")
     print("Результат:", output)
     print("Тип даних:", type(output))
+    
